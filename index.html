@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLINCO — Premium Laminates · Catalogue</title>
+  <meta name="description" content="BLINCO Premium Laminates by Virgo Laminates Limited — discover the perfect blend of style. Browse the complete premium laminate catalogue." />
+
+  <link rel="icon" type="image/png" href="assets/blinco-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <a href="#home" aria-label="BLINCO home">
+      <img src="assets/blinco-logo.png" alt="BLINCO Premium Laminates" class="nav__logo" />
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#collection">Collection</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero__plate">
+      <img src="assets/blinco-logo-teal.png" alt="BLINCO Premium Laminates" class="hero__logo" />
+    </div>
+    <p class="hero__tag">Discover the perfect blend of style</p>
+    <p class="hero__sub">Premium Laminates · Virgo Group</p>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <span class="line"></span>
+    </div>
+  </section>
+
+  <!-- ===================== INTRO ===================== -->
+  <section class="intro" aria-label="Introduction">
+    <div class="intro__outline" aria-hidden="true">INTRO</div>
+    <div class="intro__band" data-reveal>
+      <p>Discover the perfect blend of style</p>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="stats" data-reveal>
+        <div class="stat"><div class="stat__num" data-count="3500">0<span class="plus">+</span></div><div class="stat__label">Employees</div></div>
+        <div class="stat"><div class="stat__num" data-count="22500">0<span class="plus">+</span></div><div class="stat__label">Retail outlets across India</div></div>
+        <div class="stat"><div class="stat__num" data-count="44">0<span class="plus">+</span></div><div class="stat__label">Branches</div></div>
+        <div class="stat"><div class="stat__num" data-count="588">0<span class="plus">+</span></div><div class="stat__label">Distributor Channel Nodes</div></div>
+        <div class="stat"><div class="stat__num" data-count="31">0<span class="plus">+</span></div><div class="stat__label">Years of Expertise</div></div>
+        <div class="stat"><div class="stat__num" data-count="129">0<span class="plus">+</span></div><div class="stat__label">Million sq.mtr. capacity / year</div></div>
+        <div class="stat"><div class="stat__num" data-count="21000">0<span class="plus">+</span></div><div class="stat__label">Architecture &amp; Interior Designers</div></div>
+        <div class="stat"><div class="stat__num" data-count="13">0</div><div class="stat__label">Manufacturing Plants</div></div>
+        <div class="stat"><div class="stat__num" data-count="9700">0<span class="plus">+</span></div><div class="stat__label">Network Fabricators across India</div></div>
+        <div class="stat"><div class="stat__num gold-text" style="-webkit-text-stroke:0">31<span class="plus" style="-webkit-text-fill-color:initial">yrs</span></div><div class="stat__label">Part of the Virgo Group legacy</div></div>
+      </div>
+
+      <div class="about__copy">
+        <span class="eyebrow" data-reveal>About Blinco</span>
+        <hr class="divider-line" data-reveal data-delay="1" />
+        <h2 class="section-title gold-text" data-reveal data-delay="1">Crafted to be<br />remarkable</h2>
+        <p data-reveal data-delay="2">
+          We believe in consistency, crafting textures that are innovative and precisely tailored to meet
+          your requirements. With extensive experience and expertise in the field, we pride ourselves on
+          providing facilities ideal for creating world-class designs that stand out and fulfill our
+          customers' desires completely. Striving to outdo ourselves daily, we present a range that reflects
+          style, quality, and trust — resulting in decors that are truly remarkable.
+        </p>
+        <figure class="about__figure" data-reveal data-delay="3">
+          <img src="assets/factory.jpg" alt="Blinco / Virgo Laminates manufacturing facility" loading="lazy" />
+          <figcaption>13 manufacturing plants · 129+ million sq.mtr. annual capacity</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COLLECTION ===================== -->
+  <section class="section collection" id="collection">
+    <div class="wrap collection__intro" data-reveal>
+      <span class="eyebrow">The Collection</span>
+      <hr class="divider-line" />
+      <h2 class="section-title">A finish for every space</h2>
+      <p>Engineered surfaces built to endure — every Blinco laminate carries a suite of performance
+         properties, available across an expansive library of finishes and textures.</p>
+    </div>
+
+    <div class="wrap">
+      <!-- performance features -->
+      <div class="features" id="features" data-reveal data-delay="1"></div>
+
+      <!-- finishes list -->
+      <div class="finishes" id="finishes"></div>
+    </div>
+
+    <div class="boards-band" data-reveal>
+      <img src="assets/boards.jpg" alt="Blinco laminate finish samples" loading="lazy" />
+    </div>
+  </section>
+
+  <!-- ===================== CATALOGUE ===================== -->
+  <section class="section catalogue" id="catalogue">
+    <div class="wrap">
+      <div class="catalogue__head">
+        <div data-reveal>
+          <span class="eyebrow">Browse</span>
+          <hr class="divider-line" />
+          <h2 class="section-title gold-text">The Catalogue</h2>
+        </div>
+        <p data-reveal data-delay="1">Flip through every page of the Blinco premium laminate book. Tap any spread to view it full screen.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+
+      <!-- index & technical specifications -->
+      <div class="specs" id="specs">
+        <div class="catalogue__head">
+          <div data-reveal>
+            <span class="eyebrow">Reference</span>
+            <hr class="divider-line" />
+            <h2 class="section-title gold-text">Index &amp; Specifications</h2>
+          </div>
+          <p data-reveal data-delay="1">The design index and technical specifications — IS:2046 certified performance across every classification.</p>
+        </div>
+
+        <div class="specs__grid">
+          <!-- INDEX -->
+          <article class="paper" data-reveal>
+            <header class="paper__head">
+              <h3>Index</h3>
+              <span class="paper__meta">283 designs</span>
+            </header>
+            <div class="index-scroll">
+              <table class="index-table">
+                <thead>
+                  <tr><th>Sr.</th><th>Design No.</th><th>Design Name</th><th>Finish</th><th>Pg.</th></tr>
+                </thead>
+                <tbody id="indexBody"></tbody>
+              </table>
+            </div>
+            <button class="paper__cta" id="indexFull" type="button">View full index &nbsp;&rsaquo;</button>
+          </article>
+
+          <!-- TECHNICAL SPECIFICATIONS -->
+          <article class="paper" data-reveal data-delay="1">
+            <header class="paper__head">
+              <h3>Technical Specifications</h3>
+              <span class="paper__meta">IS&nbsp;2046</span>
+            </header>
+            <div class="spec-scroll">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th>Property — HGS Type</th>
+                    <th>IS2046-95<br>Blinco</th>
+                    <th>Typical Value<br>VGS Type</th>
+                    <th>IS2046/95<br>Blinco HGS&nbsp;VGS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Thickness Tolerance</td><td>±10%</td><td>±10%</td><td>±10% / ±10%</td></tr>
+                  <tr><td>Appearance</td><td>No ABC Defect</td><td>No ABC Defect</td><td>No ABC Defect</td></tr>
+                  <tr><td>Surface Wear Resistant (cycle)</td><td>&gt;350</td><td>&gt;400</td><td>150 / &gt;150</td></tr>
+                  <tr class="spec-head-row"><td>Boiling Water Resistance</td><td></td><td></td><td></td></tr>
+                  <tr><td>&nbsp;&nbsp;Thickness increases (max)</td><td>12%</td><td>8%</td><td>12% / 8%</td></tr>
+                  <tr><td>&nbsp;&nbsp;Weight increases (max)</td><td>10%</td><td>8%</td><td>10% / 8%</td></tr>
+                  <tr><td>High Temperature Resistance</td><td>Slight Effect</td><td>Slight Effect</td><td>Slight Effect</td></tr>
+                  <tr class="spec-head-row"><td>Stain Resistance</td><td></td><td></td><td></td></tr>
+                  <tr><td>&nbsp;&nbsp;Reagents 1 and 2</td><td>No Effect</td><td>No Effect</td><td>No Effect</td></tr>
+                  <tr><td>&nbsp;&nbsp;Reagents 3 and 4</td><td>Slight Effect</td><td>Slight Effect</td><td>Slight Effect</td></tr>
+                  <tr><td>Small Dia Ball Resistance</td><td>20N</td><td>22N</td><td>15N / 17.5N</td></tr>
+                  <tr><td>Dimensional Stability MD (max)</td><td>0.5%</td><td>0.34%</td><td>0.7% / 0.5%</td></tr>
+                  <tr><td>&nbsp;&nbsp;CD (max)</td><td>0.8%</td><td>0.7%</td><td>0.8% / 0.7%</td></tr>
+                  <tr><td>Resistance to dry heat (180°)</td><td>Slight Change</td><td>Slight Change</td><td>Slight Change</td></tr>
+                  <tr><td>Resistance to Cigarette Burn</td><td>Moderate Change</td><td>Moderate Change</td><td>Moderate Change</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="spec-notes">
+              <div class="spec-block">
+                <h4>Achievement</h4>
+                <p>First company ever to be certified by the Bureau of Indian Standards <strong>#IS:2046</strong> for Laminates and Industrial Laminates, with eleven classifications.</p>
+              </div>
+              <div class="spec-block">
+                <h4>Classification</h4>
+                <div class="chips">
+                  <span>CGS</span><span>CGF</span><span>HDS</span><span>HDF</span><span>HGS</span><span>HGP</span><span>HGF</span><span>VGS</span><span>VGF</span><span>VGP</span><span>VLS</span>
+                </div>
+              </div>
+              <div class="spec-block">
+                <h4>Other Products &amp; ISI</h4>
+                <div class="chips chips--isi">
+                  <span>IS:2046</span><span>IS:303</span><span>IS:710</span><span>IS:1326</span><span>IS:1659</span><span>IS:4990</span><span>IS:5509</span>
+                </div>
+              </div>
+              <ul class="spec-certs">
+                <li>Indian Green Building Council Membership</li>
+                <li>ISO 9001 &amp; ISO 14001 Certified</li>
+                <li>Sheet size 2440&nbsp;mm × 1220&nbsp;mm (8'×4') · 0.92&nbsp;mm thickness</li>
+              </ul>
+              <p class="spec-fine">Not recommended for wet or easily stained areas. Do not use detergents containing abrasive particles or excess soda. Tests may not be valid for metallic laminates; slight shade variation may occur batch to batch.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="assets/blinco-logo.png" alt="BLINCO Premium Laminates" class="footer__logo" />
+        <p>Premium laminates crafted with consistency, innovation and trust — textures tailored to bring
+           your architectural vision to life.</p>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <address>
+          <strong>Virgo Laminates Limited</strong><br />
+          Plot no. 23-B, Gollapuram Industrial Park,<br />
+          Gollapuram&nbsp;-&nbsp;515211<br />
+          Near Hindupur, Distt. Satya Sai, Puttaparthi
+        </address>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <div class="footer__links">
+          <a href="mailto:vllap@asia.com">vllap@asia.com</a>
+          <a href="#home">Home</a>
+          <a href="#about">About Blinco</a>
+          <a href="#collection">Collection</a>
+          <a href="#catalogue">Catalogue</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <span>© <span id="year"></span> Virgo Laminates Limited. All rights reserved.</span>
+      <span class="virgo">A Virgo Group Brand</span>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img src="" alt="Catalogue page" class="lightbox__img" id="lbImg" />
+    <button class="lightbox__nav next" id="lbNext" aria-label="Next">&#8250;</button>
+    <div class="lightbox__counter" id="lbCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
